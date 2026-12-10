@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261209-180249-766D-Branch-recovery-vanishing-continuant-variations-force-vanishing",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "Define continuants over $\\mathbb R[x]$ by $P_0=1$, $P_1=x$, $P_{k+2}=xP_{k+1}-q_kP_k$. For real parameter variations $\\dot q_k$ define $\\dot P_0=\\dot P_1=0$ and $\\dot P_{k+2}=x\\dot P_{k+1}-\\dot q_kP_k-q_k\\dot P_k$ (the derivative of the recurrence). Let $m\\ge0$. If $q_0,\\dots,q_{m-1}\\ne0$ and $\\dot P_m=\\dot P_{m+1}=0$ as polynomials, then $\\dot q_k=0$ for every $0\\le k\\le m-1$.",
+          "title": "Branch recovery: vanishing continuant variations force vanishing parameter variations",
+          "value": "A path branch is determined by its continuants, and a perturbation of the parameters that does not change two consecutive continuants should be trivial. This is the step that makes the characteristic-polynomial differential injective.\n\nThe proof is by induction using that $P_k$ is monic of degree $k$ and $\\deg\\dot P_m\\le m-2$. The top coefficients of $\\dot P_{m+1}$ and $\\dot P_m$ are compared to kill the last variation $\\dot q_{m-1}$, and the argument is then repeated for shorter indices. The note also checks the branch differential by computer through order ten."
+        },
+        "zh": {
+          "statement": "在 $\\mathbb R[x]$ 中定义连分式多项式 $P_0=1$，$P_1=x$，$P_{k+2}=xP_{k+1}-q_kP_k$。对实参数变分 $\\dot q_k$，定义 $\\dot P_0=\\dot P_1=0$，$\\dot P_{k+2}=x\\dot P_{k+1}-\\dot q_kP_k-q_k\\dot P_k$（递推式的导数）。设 $m\\ge0$。若 $q_0,\\dots,q_{m-1}\\ne0$ 且 $\\dot P_m=\\dot P_{m+1}=0$（作为多项式），则对每个 $0\\le k\\le m-1$ 都有 $\\dot q_k=0$。",
+          "title": "分支恢复：连分式多项式的变分为零蕴含参数变分为零",
+          "value": "路径分支由其连分式多项式决定，不改变相邻两个连分式多项式的参数扰动应当是平凡的。这一步使特征多项式微分成为单射。\n\n证明对指标归纳，利用 $P_k$ 为 $k$ 次首一多项式以及 $\\deg\\dot P_m\\le m-2$。比较 $\\dot P_{m+1}$ 与 $\\dot P_m$ 的首项系数以消去最后一个变分 $\\dot q_{m-1}$，再对更短的指标重复。文中还用计算机验证了至十阶的分支微分。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Haobo Ma",
+          "Wenlin Zhang"
+        ],
+        "locator": "quote_1: bytes 4902..5012 sha256 310d9ca2453aa1e161093c899272f727863540bdc8eded752a9e59bb9a1e16f0; quote_2: bytes 4186..4236 sha256 98643efb863c6259a0d42b0111a894d2aff434b1caf5d4105f5a63770b39fd60; quote_3: bytes 4588..4640 sha256 5173e93be9afdf65a9cae04cd74542a48411fcbaedf0a1e40454d66450e5ca4a",
+        "path": "README.md",
+        "prior_credit": "{\"authors\": [{\"affiliation\": \"ChronoAI Pte Ltd, Singapore\", \"name\": \"Haobo Ma\"}, {\"affiliation\": \"National University of Singapore; ChronoAI Pte Ltd, Singapore\", \"name\": \"Wenlin Zhang\"}], \"concept_doi\": \"10.5281/zenodo.23920567\", \"current_version\": 2, \"doi\": \"10.5281/zenodo.23920568\", \"license\": \"CC-BY-4.0\", \"source\": {\"bytes\": 21819, \"sha256\": \"96421268e1b7be2fd1d42a02285a6c123bf650b646133daef546dbd00f47d090\", \"url\": \"/api/v1/collected-papers/koljancic-oblak-2026-question-5-11-even-loop-path/files/source?version=2\"}, \"work\": \"koljancic-oblak-2026-question-5-11-even-loop-path\"}",
+        "revision": "f30e1bb072f6bfd4b91bacdd74e0e403e2ad52ad",
+        "sha256": "dabbee448817cac11fad35fb5cd6330032d20c06532bd41e586d51b2cdfeb5c6"
+      },
+      "state": "preparing",
+      "target_digest": "7bc831a7f7fe6fc56cdef0a559f21544158494560d549e496a955b123aab2b5c"
+    }
+  }
 }
